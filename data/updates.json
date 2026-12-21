@@ -1,5 +1,16 @@
 [
   {
+    "id": "fda_fr_642caa4aee62",
+    "country": "US",
+    "doctype": "guidance",
+    "title": "Medical Devices; Exemptions From Premarket Notification: Class II Devices",
+    "summary": "The Food and Drug Administration (FDA) is publishing a notice setting forth its final determination to exempt a list of class II devices published in a February 6, 2026, Federal Register notice from premarket notification requirements, subject to certain limitations. These exemptions from premarket ",
+    "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25665/medical-devices-exemptions-from-premarket-notification-class-ii-devices",
+    "date": "2026-12-17",
+    "detected_at": "2026-12-21T03:19:54.346519+00:00",
+    "unread": true
+  },
+  {
     "id": "fda_fr_685ae9889384",
     "country": "US",
     "doctype": "guidance",
@@ -2185,17 +2196,6 @@
     "summary": "",
     "link": "https://health.ec.europa.eu/document/download/15a33521-87f1-4939-92a1-ef23f2b09c6c_en?filename=mdcg_2023-6_en.pdf",
     "date": "December 2023",
-    "detected_at": "2026-06-05T06:09:35.661859+00:00",
-    "unread": true
-  },
-  {
-    "id": "fda_fr_e85502edc659",
-    "country": "US",
-    "doctype": "guidance",
-    "title": "List of Bulk Drug Substances for Which There Is a Clinical Need Under Section 503B of the Federal Food, Drug, and Cosmetic Act",
-    "summary": "The Food and Drug Administration (FDA, the Agency, or we) is evaluating substances that have been nominated for inclusion on a list of bulk drug substances (active pharmaceutical ingredients) for which there is a clinical need for outsourcing facilities to use in compounding (the 503B Bulks List). T",
-    "link": "https://www.federalregister.gov/documents/2026/05/01/2026-08552/list-of-bulk-drug-substances-for-which-there-is-a-clinical-need-under-section-503b-of-the-federal",
-    "date": "2026-05-01",
     "detected_at": "2026-06-05T06:09:35.661859+00:00",
     "unread": true
   }
