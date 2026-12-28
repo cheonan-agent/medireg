@@ -1,5 +1,27 @@
 [
   {
+    "id": "ec_mdr_guidance_55411795422d",
+    "country": "EU",
+    "doctype": "guidance",
+    "title": "MDCG 2026-8 — MDCG Position Paper: How to handle device registrations in Eudamed where functionalities are not yet available",
+    "summary": "",
+    "link": "https://health.ec.europa.eu/document/download/987050d1-e67c-4584-b098-3b51e54c11b7_en?filename=mdcg_2026-8.pdf",
+    "date": "December 2026",
+    "detected_at": "2026-12-28T04:01:01.075998+00:00",
+    "unread": true
+  },
+  {
+    "id": "ec_mdr_guidance_4e095ccc5146",
+    "country": "EU",
+    "doctype": "guidance",
+    "title": "MDCG 2019-9 - rev.2MDCG 2019-9 – rev. 2 Appendix — Summary of safety and clinical performanceTemplate for the Summary of safety and clinical performance",
+    "summary": "",
+    "link": "https://health.ec.europa.eu/document/download/5f082b2f-8d51-495c-9ab9-985a9f39ece4_en?filename=md_mdcg_2019_9_sscp_en.pdf",
+    "date": "December 2026",
+    "detected_at": "2026-12-28T04:01:01.075998+00:00",
+    "unread": true
+  },
+  {
     "id": "fda_fr_642caa4aee62",
     "country": "US",
     "doctype": "guidance",
@@ -2174,28 +2196,6 @@
     "summary": "",
     "link": "https://health.ec.europa.eu/document/download/a396270b-926d-46b5-b15b-a930171f2f86_en?filename=md_new-reg_annex-xvi_q-n-a_transition-prov.pdf",
     "date": "September 2023",
-    "detected_at": "2026-06-05T06:09:35.661859+00:00",
-    "unread": true
-  },
-  {
-    "id": "ec_mdr_guidance_249f80db7e34",
-    "country": "EU",
-    "doctype": "guidance",
-    "title": "MDCG 2023-5 — Guidance on qualification and classification of Annex XVI products - A guide for manufacturers and notified bodies",
-    "summary": "",
-    "link": "https://health.ec.europa.eu/document/download/ea4acf26-979a-4dbb-92ff-8d1d804da51a_en?filename=mdcg_2023-5_en.pdf",
-    "date": "December 2023",
-    "detected_at": "2026-06-05T06:09:35.661859+00:00",
-    "unread": true
-  },
-  {
-    "id": "ec_mdr_guidance_9ae349851508",
-    "country": "EU",
-    "doctype": "guidance",
-    "title": "MDCG 2023-6 — Guidance on demonstration of equivalence for Annex XVI products - A guide for manufacturers and notified bodies",
-    "summary": "",
-    "link": "https://health.ec.europa.eu/document/download/15a33521-87f1-4939-92a1-ef23f2b09c6c_en?filename=mdcg_2023-6_en.pdf",
-    "date": "December 2023",
     "detected_at": "2026-06-05T06:09:35.661859+00:00",
     "unread": true
   }
